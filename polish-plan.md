@@ -24,7 +24,7 @@
 ## 执行阶段
 
 ### Phase 1 — 机器扫描定级（无人工，可批量）
-对 400 章跑 check-degeneration.js + check-ai-patterns.js + normalize-punctuation.js，输出每章 blocking/advisory 计数与严重章节清单（已运行，结果在 `.claude/style-scan-result.json`）。
+对 400 章跑 check-degeneration.js + check-ai-patterns.js + normalize-punctuation.js，输出每章 blocking/advisory 计数与严重章节清单。
 **验收：** 得到按严重度排序的重灾清单（预计 V3 最重）。
 
 ### Phase 2 — 风格层修复（每批 20-30 章，人工+AI 逐章）
